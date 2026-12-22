@@ -1,0 +1,4 @@
+# app-ads.txt fuer PathTimer Studio
+# Sobald dein Google AdMob Konto aktiv ist, fuege hier die Zeile ein,
+# die dir AdMob anzeigt (ohne '#' am Anfang). Beispiel:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
